@@ -1,3 +1,5 @@
+# SynGPipe Wiki
+
 Welcome to the **SynGPipe** documentation.
 
 SynGPipe is a prototype Jupyter Notebook-based pipeline for generating synthetic tabular datasets from pseudonymized, real cross-sectional data and evaluating the resulting data. It was developed as part of the **PHASE-IV AI** project.
